@@ -4,9 +4,8 @@
   "description": "",
   "private": "true",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "build": "webpack",
-    "start": "webpack serve --open",
+    "build": "node init && webpack",
+    "start": "node init && webpack serve --open",
     "server": "node server.js"
   },
   "keywords": [],
